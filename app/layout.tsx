@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "GF Consulting ApS | IT Consulting",
+  title: "GF Consulting ApS | AI and automation",
   description:
-    "GF Consulting ApS provides professional IT consulting and technology advisory services to businesses in Denmark.",
+    "GF Consulting ApS helps small businesses in Denmark automate quotes, email and bookkeeping with practical AI, with a person approving every step.",
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",

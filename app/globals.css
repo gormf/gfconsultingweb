@@ -126,9 +126,8 @@ h1 {
   color: var(--paper);
 }
 
-/* About + company sections */
-.about,
-.company {
+/* Two-column sections (services, products, case, company) */
+.split {
   display: grid;
   grid-template-columns: minmax(180px, 0.7fr) minmax(0, 1.6fr);
   gap: 80px;
@@ -138,8 +137,7 @@ h1 {
   border-bottom: 1px solid var(--line);
 }
 
-.about-content h2,
-.company h2 {
+.split h2 {
   margin: 0;
   font-size: clamp(36px, 5vw, 68px);
   font-weight: 460;
@@ -147,7 +145,7 @@ h1 {
   letter-spacing: -0.055em;
 }
 
-.about-content p {
+.lead {
   max-width: 690px;
   margin: 36px 0 0;
   color: var(--muted);
@@ -155,6 +153,64 @@ h1 {
   line-height: 1.75;
 }
 
+/* Services */
+.service-list {
+  margin: 56px 0 0;
+}
+
+.service-list li {
+  display: grid;
+  gap: 8px;
+  padding: 26px 0;
+  border-top: 1px solid var(--line);
+}
+
+.service-list li p {
+  max-width: 690px;
+}
+
+.service-list li:last-child {
+  border-bottom: 1px solid var(--line);
+}
+
+.service-list h3 {
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+.service-list p {
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.service-list .price {
+  color: var(--ink);
+  font-weight: 500;
+}
+
+/* Products */
+.link-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 20px;
+  margin-top: 38px;
+}
+
+.text-link {
+  font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+/* Case */
+#case .detail-list {
+  margin-top: 56px;
+}
+
+/* Company */
 .company {
   background: var(--card);
 }
@@ -164,11 +220,12 @@ h1 {
   margin-top: 28px;
 }
 
-.company-details {
+/* Term / value rows (case, company) */
+.detail-list {
   margin: 0;
 }
 
-.company-details div {
+.detail-list div {
   display: grid;
   grid-template-columns: 180px 1fr;
   gap: 24px;
@@ -176,16 +233,16 @@ h1 {
   border-top: 1px solid var(--line);
 }
 
-.company-details div:last-child {
+.detail-list div:last-child {
   border-bottom: 1px solid var(--line);
 }
 
-.company-details dt {
+.detail-list dt {
   color: var(--muted);
   font-size: 14px;
 }
 
-.company-details dd {
+.detail-list dd {
   margin: 0;
   font-size: 16px;
   line-height: 1.55;
@@ -228,14 +285,13 @@ footer {
     font-size: clamp(50px, 16vw, 72px);
   }
 
-  .about,
-  .company {
+  .split {
     grid-template-columns: 1fr;
     gap: 42px;
     padding: 76px 22px;
   }
 
-  .company-details div {
+  .detail-list div {
     grid-template-columns: 1fr;
     gap: 8px;
   }
